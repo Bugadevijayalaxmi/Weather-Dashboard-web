@@ -1,0 +1,27 @@
+.property-card img {
+    max-height: 230px;
+    object-fit: cover;
+}
+
+body {
+    background: #f8f9fa;
+}
+
+.card {
+    border: none;
+}
+
+.navbar-brand {
+    font-weight: 700;
+}
+
+img#imagePreview {
+    max-height: 320px;
+    object-fit: contain;
+}
+
+@media (max-width: 576px) {
+    .property-card img {
+        max-height: 200px;
+    }
+}
